@@ -1,0 +1,1 @@
+LuLu Hypermarkets — Streamlit Multi-page Dashboard\n\nThis fixed package uses pathlib to load data from app/data consistently.\n

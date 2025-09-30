@@ -1,0 +1,101 @@
+TransactionID,TransactionDate,CustomerID,StoreID,ProductCategory,ProductID,Quantity,Price,TotalAmount,PaymentMethod,AdChannel,AdBudgetCategory,LoyaltyID,Age,Gender,MaritalStatus,IncomeBracket,City,Segment,EnrollmentDate,Tier,PointsBalance,IsActive
+T0001,2024-07-02,CUST1021,Store_1,Grocery,P489,1,104.41,104.41,Cash,Search,Medium,LOY2021,41,Female,Married,10k-25k,Ajman,Promotional,2020-04-21,Silver,2489,True
+T0002,2024-08-23,CUST1022,Store_5,Electronics,P926,2,212.14,424.28,Cash,Search,Medium,LOY2022,61,Female,Married,>50k,Sharjah,Regular,2021-10-31,Gold,9823,True
+T0003,2024-07-04,CUST1034,Store_1,Home,P180,1,184.84,184.84,Mobile Wallet,Search,Low,LOY2034,59,Male,Married,5k-10k,Sharjah,Regular,2022-04-21,Bronze,2427,False
+T0004,2024-04-26,CUST1036,Store_2,Beauty,P171,1,159.3,159.3,Cash,Social,Medium,LOY2036,33,Male,Married,<5k,Abu Dhabi,Regular,2023-07-16,Bronze,5052,True
+T0005,2024-02-21,CUST1049,Store_3,Grocery,P975,2,40.48,80.96,Card,Search,Medium,LOY2049,26,Female,Single,<5k,Ras Al Khaimah,Regular,2023-04-13,Silver,16281,True
+T0006,2024-03-24,CUST1024,Store_3,Home,P750,1,213.75,213.75,Mobile Wallet,Email,Low,LOY2024,55,Male,Single,10k-25k,Ajman,Regular,2019-02-24,Silver,9540,True
+T0007,2024-02-06,CUST1023,Store_3,Fresh,P786,1,169.42,169.42,Mobile Wallet,Social,Low,LOY2023,47,Female,Single,5k-10k,Abu Dhabi,Regular,2022-05-17,Bronze,9207,True
+T0008,2024-03-24,CUST1038,Store_2,Fashion,P846,1,224.96,224.96,Card,Print,Medium,LOY2038,64,Female,Married,10k-25k,Abu Dhabi,High-Value,2019-01-14,Silver,5387,True
+T0009,2024-06-15,CUST1029,Store_4,Electronics,P755,1,219.43,219.43,Card,Email,Medium,LOY2029,39,Male,Single,10k-25k,Abu Dhabi,High-Value,2022-12-07,Silver,16347,True
+T0010,2024-06-10,CUST1049,Store_1,Fresh,P941,1,216.08,216.08,Cash,Print,Low,LOY2049,26,Female,Single,<5k,Ras Al Khaimah,Regular,2023-04-13,Silver,16281,True
+T0011,2024-04-18,CUST1025,Store_3,Grocery,P316,1,28.93,28.93,Mobile Wallet,Email,High,LOY2025,19,Male,Married,25k-50k,Ajman,Regular,2022-02-23,Silver,16364,True
+T0012,2024-03-14,CUST1041,Store_4,Home,P758,1,234.28,234.28,Gift Card,Social,Low,LOY2041,72,Female,Single,5k-10k,Ras Al Khaimah,Occasional,2019-11-23,Silver,13479,True
+T0013,2024-10-26,CUST1016,Store_2,Fresh,P862,3,194.96,584.88,Mobile Wallet,Email,Low,LOY2016,41,Female,Single,<5k,Sharjah,Occasional,2021-05-14,Silver,5881,True
+T0014,2024-03-11,CUST1027,Store_5,Home,P470,1,208.56,208.56,Card,Social,Low,LOY2027,50,Male,Single,25k-50k,Abu Dhabi,Regular,2023-01-06,Bronze,19223,True
+T0015,2024-02-26,CUST1032,Store_4,Grocery,P873,4,23.08,92.32,Cash,Email,High,LOY2032,66,Male,Married,<5k,Dubai,Regular,2020-03-27,Silver,6833,True
+T0016,2024-02-02,CUST1009,Store_2,Pharmacy,P796,4,245.77,983.08,Gift Card,TV,Low,LOY2009,40,Female,Married,5k-10k,Abu Dhabi,Occasional,2019-07-29,Bronze,13296,False
+T0017,2024-10-10,CUST1024,Store_4,Fashion,P579,1,170.38,170.38,Mobile Wallet,OOH,Low,LOY2024,55,Male,Single,10k-25k,Ajman,Regular,2019-02-24,Silver,9540,True
+T0018,2024-06-23,CUST1000,Store_1,Beauty,P649,1,185.27,185.27,Mobile Wallet,Social,Low,LOY2000,56,Male,Single,<5k,Dubai,Regular,2022-08-02,Bronze,8130,True
+T0019,2024-01-02,CUST1007,Store_3,Home,P261,1,185.15,185.15,Gift Card,Social,Low,LOY2007,56,Male,Single,>50k,Abu Dhabi,Regular,2019-10-13,Silver,9435,True
+T0020,2024-09-16,CUST1046,Store_3,Fashion,P880,1,198.52,198.52,Card,Social,Low,LOY2046,68,Male,Single,>50k,Ajman,Regular,2019-11-15,Silver,3373,False
+T0021,2024-03-19,CUST1006,Store_3,Pharmacy,P754,1,196.32,196.32,Card,OOH,High,LOY2006,38,Female,Married,5k-10k,Ajman,High-Value,2020-04-02,Silver,19128,False
+T0022,2024-06-14,CUST1023,Store_2,Fashion,P897,1,219.47,219.47,Cash,Search,Medium,LOY2023,47,Female,Single,5k-10k,Abu Dhabi,Regular,2022-05-17,Bronze,9207,True
+T0023,2024-05-02,CUST1031,Store_1,Grocery,P471,1,91.99,91.99,Mobile Wallet,Print,High,LOY2031,42,Male,Married,10k-25k,Dubai,Regular,2021-05-09,Bronze,18071,False
+T0024,2024-09-05,CUST1003,Store_2,Fashion,P180,1,186.58,186.58,Cash,Email,Low,LOY2003,32,Female,Single,5k-10k,Dubai,Regular,2023-02-27,Gold,3506,True
+T0025,2024-08-31,CUST1004,Store_5,Pharmacy,P228,2,179.18,358.36,Card,TV,Low,LOY2004,60,Male,Married,10k-25k,Abu Dhabi,Occasional,2020-07-17,Bronze,13284,True
+T0026,2024-04-18,CUST1035,Store_2,Electronics,P640,1,203.3,203.3,Gift Card,TV,Medium,LOY2035,45,Female,Single,5k-10k,Ras Al Khaimah,Regular,2020-07-23,Bronze,4000,True
+T0027,2024-07-10,CUST1034,Store_2,Beauty,P419,1,209.59,209.59,Gift Card,OOH,Medium,LOY2034,59,Male,Married,5k-10k,Sharjah,Regular,2022-04-21,Bronze,2427,False
+T0028,2024-04-25,CUST1028,Store_5,Home,P223,2,205.8,411.6,Card,Social,Low,LOY2028,29,Male,Single,5k-10k,Sharjah,Regular,2022-08-23,Platinum,5878,True
+T0029,2024-04-22,CUST1004,Store_3,Grocery,P702,1,24.54,24.54,Card,Social,High,LOY2004,60,Male,Married,10k-25k,Abu Dhabi,Occasional,2020-07-17,Bronze,13284,True
+T0030,2024-04-27,CUST1000,Store_1,Beauty,P746,2,171.91,343.82,Cash,TV,Low,LOY2000,56,Male,Single,<5k,Dubai,Regular,2022-08-02,Bronze,8130,True
+T0031,2024-09-20,CUST1004,Store_1,Pharmacy,P438,1,95.65,95.65,Cash,Email,Low,LOY2004,60,Male,Married,10k-25k,Abu Dhabi,Occasional,2020-07-17,Bronze,13284,True
+T0032,2024-10-03,CUST1015,Store_3,Beauty,P597,2,191.95,383.9,Card,Search,Low,LOY2015,57,Female,Single,10k-25k,Abu Dhabi,High-Value,2022-04-24,Bronze,4452,True
+T0033,2024-08-30,CUST1008,Store_5,Fashion,P584,2,183.1,366.2,Card,Print,Medium,LOY2008,36,Male,Single,>50k,Dubai,Regular,2023-02-17,Bronze,11310,True
+T0034,2024-06-30,CUST1026,Store_2,Grocery,P199,1,126.18,126.18,Gift Card,Email,High,LOY2026,38,Male,Single,5k-10k,Sharjah,Regular,2020-02-12,Bronze,4611,True
+T0035,2024-02-20,CUST1027,Store_4,Home,P984,1,201.62,201.62,Cash,OOH,Medium,LOY2027,50,Male,Single,25k-50k,Abu Dhabi,Regular,2023-01-06,Bronze,19223,True
+T0036,2024-05-07,CUST1003,Store_4,Beauty,P447,1,207.21,207.21,Cash,Email,Medium,LOY2003,32,Female,Single,5k-10k,Dubai,Regular,2023-02-27,Gold,3506,True
+T0037,2024-08-04,CUST1012,Store_2,Fashion,P559,1,192.1,192.1,Card,Radio,Medium,LOY2012,41,Male,Married,5k-10k,Ras Al Khaimah,Promotional,2024-01-02,Gold,11151,True
+T0038,2024-08-14,CUST1011,Store_3,Home,P355,2,216.04,432.08,Cash,Print,Medium,LOY2011,28,Female,Married,5k-10k,Ras Al Khaimah,Regular,2023-02-25,Gold,13245,True
+T0039,2024-02-17,CUST1035,Store_1,Grocery,P767,2,4.31,8.62,Cash,Social,Medium,LOY2035,45,Female,Single,5k-10k,Ras Al Khaimah,Regular,2020-07-23,Bronze,4000,True
+T0040,2024-09-03,CUST1048,Store_2,Fresh,P516,1,236.18,236.18,Gift Card,Radio,Low,LOY2048,38,Female,Single,5k-10k,Sharjah,Occasional,2024-05-14,Silver,2082,False
+T0041,2024-01-02,CUST1013,Store_4,Grocery,P268,1,98.35,98.35,Gift Card,Social,Medium,LOY2013,70,Female,Single,<5k,Sharjah,Regular,2022-01-21,Bronze,10457,True
+T0042,2024-05-26,CUST1024,Store_3,Pharmacy,P903,1,175.61,175.61,Gift Card,Search,Medium,LOY2024,55,Male,Single,10k-25k,Ajman,Regular,2019-02-24,Silver,9540,True
+T0043,2024-03-20,CUST1027,Store_5,Beauty,P835,4,159.03,636.12,Gift Card,Email,Low,LOY2027,50,Male,Single,25k-50k,Abu Dhabi,Regular,2023-01-06,Bronze,19223,True
+T0044,2024-06-09,CUST1012,Store_3,Fresh,P159,1,215.12,215.12,Cash,TV,Medium,LOY2012,41,Male,Married,5k-10k,Ras Al Khaimah,Promotional,2024-01-02,Gold,11151,True
+T0045,2024-01-30,CUST1003,Store_1,Fashion,P588,1,223.58,223.58,Card,TV,Low,LOY2003,32,Female,Single,5k-10k,Dubai,Regular,2023-02-27,Gold,3506,True
+T0046,2024-02-04,CUST1032,Store_1,Pharmacy,P290,1,191.39,191.39,Cash,TV,Low,LOY2032,66,Male,Married,<5k,Dubai,Regular,2020-03-27,Silver,6833,True
+T0047,2024-10-23,CUST1043,Store_2,Home,P222,1,163.22,163.22,Card,Social,Low,LOY2043,74,Female,Single,5k-10k,Sharjah,Regular,2021-05-15,Bronze,17450,False
+T0048,2024-10-25,CUST1038,Store_1,Fashion,P183,2,201.25,402.5,Gift Card,TV,Medium,LOY2038,64,Female,Married,10k-25k,Abu Dhabi,High-Value,2019-01-14,Silver,5387,True
+T0049,2024-06-09,CUST1036,Store_5,Electronics,P367,4,223.99,895.96,Card,Social,Medium,LOY2036,33,Male,Married,<5k,Abu Dhabi,Regular,2023-07-16,Bronze,5052,True
+T0050,2024-08-22,CUST1015,Store_3,Home,P234,1,202.07,202.07,Mobile Wallet,Email,Low,LOY2015,57,Female,Single,10k-25k,Abu Dhabi,High-Value,2022-04-24,Bronze,4452,True
+T0051,2024-02-07,CUST1020,Store_1,Grocery,P569,1,62.01,62.01,Cash,Email,Medium,LOY2020,19,Female,Single,<5k,Abu Dhabi,Occasional,2020-03-23,Platinum,11922,True
+T0052,2024-06-27,CUST1034,Store_2,Fashion,P371,1,176.46,176.46,Card,Search,Low,LOY2034,59,Male,Married,5k-10k,Sharjah,Regular,2022-04-21,Bronze,2427,False
+T0053,2024-08-12,CUST1004,Store_2,Electronics,P391,1,208.81,208.81,Card,Social,Medium,LOY2004,60,Male,Married,10k-25k,Abu Dhabi,Occasional,2020-07-17,Bronze,13284,True
+T0054,2024-10-10,CUST1034,Store_3,Fashion,P926,2,185.34,370.68,Cash,TV,Medium,LOY2034,59,Male,Married,5k-10k,Sharjah,Regular,2022-04-21,Bronze,2427,False
+T0055,2024-02-24,CUST1019,Store_1,Fresh,P370,1,189.51,189.51,Cash,Social,Medium,LOY2019,70,Female,Married,5k-10k,Ajman,Occasional,2019-07-11,Bronze,7390,True
+T0056,2024-04-17,CUST1047,Store_5,Fresh,P378,1,136.68,136.68,Mobile Wallet,OOH,Medium,LOY2047,24,Male,Married,<5k,Sharjah,Regular,2020-03-16,Silver,12161,False
+T0057,2024-09-15,CUST1045,Store_3,Fresh,P803,1,244.38,244.38,Mobile Wallet,Social,Low,LOY2045,54,Male,Married,5k-10k,Abu Dhabi,Occasional,2020-07-23,Gold,5726,True
+T0058,2024-08-04,CUST1031,Store_3,Pharmacy,P152,2,259.58,519.16,Cash,OOH,Low,LOY2031,42,Male,Married,10k-25k,Dubai,Regular,2021-05-09,Bronze,18071,False
+T0059,2024-05-14,CUST1017,Store_1,Grocery,P441,1,64.9,64.9,Card,TV,Low,LOY2017,20,Male,Single,5k-10k,Sharjah,Promotional,2019-03-07,Bronze,14069,True
+T0060,2024-10-14,CUST1010,Store_4,Fashion,P822,1,194.17,194.17,Gift Card,Print,High,LOY2010,28,Male,Married,10k-25k,Ajman,High-Value,2022-10-17,Platinum,18525,True
+T0061,2024-10-06,CUST1000,Store_1,Grocery,P807,1,73.92,73.92,Card,TV,High,LOY2000,56,Male,Single,<5k,Dubai,Regular,2022-08-02,Bronze,8130,True
+T0062,2024-08-08,CUST1002,Store_3,Fashion,P665,1,204.36,204.36,Card,Email,Medium,LOY2002,46,Female,Single,>50k,Ajman,Regular,2019-02-21,Bronze,1679,True
+T0063,2024-07-02,CUST1008,Store_1,Electronics,P473,1,147.62,147.62,Cash,Email,Low,LOY2008,36,Male,Single,>50k,Dubai,Regular,2023-02-17,Bronze,11310,True
+T0064,2024-10-13,CUST1013,Store_2,Beauty,P205,4,278.5,1114.0,Mobile Wallet,Email,Low,LOY2013,70,Female,Single,<5k,Sharjah,Regular,2022-01-21,Bronze,10457,True
+T0065,2024-03-24,CUST1026,Store_5,Beauty,P258,1,255.41,255.41,Card,Email,Low,LOY2026,38,Male,Single,5k-10k,Sharjah,Regular,2020-02-12,Bronze,4611,True
+T0066,2024-07-29,CUST1011,Store_4,Grocery,P283,1,57.98,57.98,Mobile Wallet,Search,Low,LOY2011,28,Female,Married,5k-10k,Ras Al Khaimah,Regular,2023-02-25,Gold,13245,True
+T0067,2024-07-14,CUST1042,Store_2,Electronics,P263,1,177.56,177.56,Cash,Radio,Medium,LOY2042,69,Female,Single,10k-25k,Ajman,Regular,2022-11-30,Bronze,3913,True
+T0068,2024-06-28,CUST1002,Store_4,Fresh,P304,1,135.84,135.84,Gift Card,Email,Low,LOY2002,46,Female,Single,>50k,Ajman,Regular,2019-02-21,Bronze,1679,True
+T0069,2024-07-23,CUST1019,Store_2,Fresh,P124,1,271.7,271.7,Card,Email,Low,LOY2019,70,Female,Married,5k-10k,Ajman,Occasional,2019-07-11,Bronze,7390,True
+T0070,2024-06-28,CUST1021,Store_3,Pharmacy,P171,2,181.87,363.74,Mobile Wallet,Email,Low,LOY2021,41,Female,Married,10k-25k,Ajman,Promotional,2020-04-21,Silver,2489,True
+T0071,2024-01-15,CUST1041,Store_5,Home,P795,3,220.04,660.12,Mobile Wallet,Email,Low,LOY2041,72,Female,Single,5k-10k,Ras Al Khaimah,Occasional,2019-11-23,Silver,13479,True
+T0072,2024-01-20,CUST1007,Store_3,Fresh,P694,2,194.32,388.64,Mobile Wallet,Email,Medium,LOY2007,56,Male,Single,>50k,Abu Dhabi,Regular,2019-10-13,Silver,9435,True
+T0073,2024-08-11,CUST1006,Store_5,Home,P453,2,186.73,373.46,Mobile Wallet,Social,Medium,LOY2006,38,Female,Married,5k-10k,Ajman,High-Value,2020-04-02,Silver,19128,False
+T0074,2024-05-10,CUST1038,Store_5,Grocery,P494,3,63.76,191.28,Card,Social,Medium,LOY2038,64,Female,Married,10k-25k,Abu Dhabi,High-Value,2019-01-14,Silver,5387,True
+T0075,2024-07-05,CUST1002,Store_4,Grocery,P632,1,103.17,103.17,Card,Search,Medium,LOY2002,46,Female,Single,>50k,Ajman,Regular,2019-02-21,Bronze,1679,True
+T0076,2024-03-04,CUST1027,Store_1,Beauty,P438,1,188.05,188.05,Mobile Wallet,Print,Medium,LOY2027,50,Male,Single,25k-50k,Abu Dhabi,Regular,2023-01-06,Bronze,19223,True
+T0077,2024-06-16,CUST1046,Store_3,Fashion,P416,1,220.6,220.6,Gift Card,TV,Low,LOY2046,68,Male,Single,>50k,Ajman,Regular,2019-11-15,Silver,3373,False
+T0078,2024-08-03,CUST1025,Store_3,Fashion,P230,1,129.81,129.81,Card,Print,Low,LOY2025,19,Male,Married,25k-50k,Ajman,Regular,2022-02-23,Silver,16364,True
+T0079,2024-10-18,CUST1042,Store_4,Beauty,P866,1,173.54,173.54,Card,Search,Low,LOY2042,69,Female,Single,10k-25k,Ajman,Regular,2022-11-30,Bronze,3913,True
+T0080,2024-06-04,CUST1019,Store_4,Fashion,P953,1,215.38,215.38,Cash,OOH,High,LOY2019,70,Female,Married,5k-10k,Ajman,Occasional,2019-07-11,Bronze,7390,True
+T0081,2024-08-26,CUST1018,Store_2,Home,P904,2,229.1,458.2,Mobile Wallet,TV,Low,LOY2018,39,Female,Single,>50k,Sharjah,Regular,2019-03-03,Gold,2849,False
+T0082,2024-03-27,CUST1028,Store_4,Beauty,P318,1,221.62,221.62,Gift Card,Print,Medium,LOY2028,29,Male,Single,5k-10k,Sharjah,Regular,2022-08-23,Platinum,5878,True
+T0083,2024-02-17,CUST1042,Store_1,Electronics,P627,1,132.66,132.66,Mobile Wallet,Print,Medium,LOY2042,69,Female,Single,10k-25k,Ajman,Regular,2022-11-30,Bronze,3913,True
+T0084,2024-04-11,CUST1048,Store_2,Beauty,P417,1,220.27,220.27,Card,Radio,Low,LOY2048,38,Female,Single,5k-10k,Sharjah,Occasional,2024-05-14,Silver,2082,False
+T0085,2024-02-07,CUST1009,Store_1,Grocery,P350,1,89.91,89.91,Gift Card,Email,Medium,LOY2009,40,Female,Married,5k-10k,Abu Dhabi,Occasional,2019-07-29,Bronze,13296,False
+T0086,2024-07-15,CUST1029,Store_4,Beauty,P689,2,259.98,519.96,Card,Search,Low,LOY2029,39,Male,Single,10k-25k,Abu Dhabi,High-Value,2022-12-07,Silver,16347,True
+T0087,2024-02-24,CUST1031,Store_4,Fresh,P251,1,149.62,149.62,Cash,OOH,High,LOY2031,42,Male,Married,10k-25k,Dubai,Regular,2021-05-09,Bronze,18071,False
+T0088,2024-01-26,CUST1049,Store_4,Fresh,P280,1,181.85,181.85,Gift Card,TV,Low,LOY2049,26,Female,Single,<5k,Ras Al Khaimah,Regular,2023-04-13,Silver,16281,True
+T0089,2024-03-09,CUST1035,Store_2,Pharmacy,P224,1,173.73,173.73,Gift Card,Search,Medium,LOY2035,45,Female,Single,5k-10k,Ras Al Khaimah,Regular,2020-07-23,Bronze,4000,True
+T0090,2024-08-14,CUST1029,Store_5,Fashion,P709,1,206.14,206.14,Mobile Wallet,Email,Medium,LOY2029,39,Male,Single,10k-25k,Abu Dhabi,High-Value,2022-12-07,Silver,16347,True
+T0091,2024-03-22,CUST1039,Store_5,Home,P950,1,181.18,181.18,Gift Card,Social,Medium,LOY2039,68,Male,Married,<5k,Ajman,Regular,2023-04-04,Bronze,8002,True
+T0092,2024-05-21,CUST1047,Store_4,Home,P365,1,185.14,185.14,Card,Social,Low,LOY2047,24,Male,Married,<5k,Sharjah,Regular,2020-03-16,Silver,12161,False
+T0093,2024-05-20,CUST1049,Store_5,Home,P741,1,241.91,241.91,Card,Social,Medium,LOY2049,26,Female,Single,<5k,Ras Al Khaimah,Regular,2023-04-13,Silver,16281,True
+T0094,2024-05-19,CUST1028,Store_1,Beauty,P392,1,179.29,179.29,Card,TV,Low,LOY2028,29,Male,Single,5k-10k,Sharjah,Regular,2022-08-23,Platinum,5878,True
+T0095,2024-03-18,CUST1021,Store_3,Fashion,P182,2,198.04,396.08,Card,Print,High,LOY2021,41,Female,Married,10k-25k,Ajman,Promotional,2020-04-21,Silver,2489,True
+T0096,2024-02-02,CUST1014,Store_4,Beauty,P256,1,224.22,224.22,Card,TV,High,LOY2014,53,Male,Married,10k-25k,Abu Dhabi,Regular,2019-06-28,Bronze,2479,True
+T0097,2024-07-31,CUST1026,Store_4,Electronics,P655,1,164.17,164.17,Gift Card,TV,Low,LOY2026,38,Male,Single,5k-10k,Sharjah,Regular,2020-02-12,Bronze,4611,True
+T0098,2024-10-26,CUST1003,Store_2,Pharmacy,P530,2,208.32,416.64,Gift Card,Social,Low,LOY2003,32,Female,Single,5k-10k,Dubai,Regular,2023-02-27,Gold,3506,True
+T0099,2024-09-01,CUST1044,Store_1,Pharmacy,P883,1,213.36,213.36,Gift Card,Print,Medium,LOY2044,20,Female,Married,10k-25k,Abu Dhabi,Regular,2020-11-27,Bronze,10636,True
+T0100,2024-08-02,CUST1000,Store_3,Electronics,P871,2,200.43,400.86,Gift Card,Radio,Low,LOY2000,56,Male,Single,<5k,Dubai,Regular,2022-08-02,Bronze,8130,True

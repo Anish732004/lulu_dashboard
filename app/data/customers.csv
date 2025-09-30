@@ -1,0 +1,51 @@
+CustomerID,LoyaltyID,Age,Gender,MaritalStatus,IncomeBracket,City,Segment,EnrollmentDate,Tier,PointsBalance,IsActive
+CUST1000,LOY2000,56,Male,Single,<5k,Dubai,Regular,2022-08-02,Bronze,8130,True
+CUST1001,LOY2001,69,Female,Single,5k-10k,Sharjah,Promotional,2019-08-17,Bronze,19531,True
+CUST1002,LOY2002,46,Female,Single,>50k,Ajman,Regular,2019-02-21,Bronze,1679,True
+CUST1003,LOY2003,32,Female,Single,5k-10k,Dubai,Regular,2023-02-27,Gold,3506,True
+CUST1004,LOY2004,60,Male,Married,10k-25k,Abu Dhabi,Occasional,2020-07-17,Bronze,13284,True
+CUST1005,LOY2005,25,Male,Married,25k-50k,Ajman,Occasional,2020-05-16,Silver,7253,True
+CUST1006,LOY2006,38,Female,Married,5k-10k,Ajman,High-Value,2020-04-02,Silver,19128,False
+CUST1007,LOY2007,56,Male,Single,>50k,Abu Dhabi,Regular,2019-10-13,Silver,9435,True
+CUST1008,LOY2008,36,Male,Single,>50k,Dubai,Regular,2023-02-17,Bronze,11310,True
+CUST1009,LOY2009,40,Female,Married,5k-10k,Abu Dhabi,Occasional,2019-07-29,Bronze,13296,False
+CUST1010,LOY2010,28,Male,Married,10k-25k,Ajman,High-Value,2022-10-17,Platinum,18525,True
+CUST1011,LOY2011,28,Female,Married,5k-10k,Ras Al Khaimah,Regular,2023-02-25,Gold,13245,True
+CUST1012,LOY2012,41,Male,Married,5k-10k,Ras Al Khaimah,Promotional,2024-01-02,Gold,11151,True
+CUST1013,LOY2013,70,Female,Single,<5k,Sharjah,Regular,2022-01-21,Bronze,10457,True
+CUST1014,LOY2014,53,Male,Married,10k-25k,Abu Dhabi,Regular,2019-06-28,Bronze,2479,True
+CUST1015,LOY2015,57,Female,Single,10k-25k,Abu Dhabi,High-Value,2022-04-24,Bronze,4452,True
+CUST1016,LOY2016,41,Female,Single,<5k,Sharjah,Occasional,2021-05-14,Silver,5881,True
+CUST1017,LOY2017,20,Male,Single,5k-10k,Sharjah,Promotional,2019-03-07,Bronze,14069,True
+CUST1018,LOY2018,39,Female,Single,>50k,Sharjah,Regular,2019-03-03,Gold,2849,False
+CUST1019,LOY2019,70,Female,Married,5k-10k,Ajman,Occasional,2019-07-11,Bronze,7390,True
+CUST1020,LOY2020,19,Female,Single,<5k,Abu Dhabi,Occasional,2020-03-23,Platinum,11922,True
+CUST1021,LOY2021,41,Female,Married,10k-25k,Ajman,Promotional,2020-04-21,Silver,2489,True
+CUST1022,LOY2022,61,Female,Married,>50k,Sharjah,Regular,2021-10-31,Gold,9823,True
+CUST1023,LOY2023,47,Female,Single,5k-10k,Abu Dhabi,Regular,2022-05-17,Bronze,9207,True
+CUST1024,LOY2024,55,Male,Single,10k-25k,Ajman,Regular,2019-02-24,Silver,9540,True
+CUST1025,LOY2025,19,Male,Married,25k-50k,Ajman,Regular,2022-02-23,Silver,16364,True
+CUST1026,LOY2026,38,Male,Single,5k-10k,Sharjah,Regular,2020-02-12,Bronze,4611,True
+CUST1027,LOY2027,50,Male,Single,25k-50k,Abu Dhabi,Regular,2023-01-06,Bronze,19223,True
+CUST1028,LOY2028,29,Male,Single,5k-10k,Sharjah,Regular,2022-08-23,Platinum,5878,True
+CUST1029,LOY2029,39,Male,Single,10k-25k,Abu Dhabi,High-Value,2022-12-07,Silver,16347,True
+CUST1030,LOY2030,61,Female,Married,10k-25k,Ras Al Khaimah,Promotional,2022-01-21,Bronze,851,True
+CUST1031,LOY2031,42,Male,Married,10k-25k,Dubai,Regular,2021-05-09,Bronze,18071,False
+CUST1032,LOY2032,66,Male,Married,<5k,Dubai,Regular,2020-03-27,Silver,6833,True
+CUST1033,LOY2033,44,Female,Married,25k-50k,Dubai,Occasional,2021-07-08,Silver,11938,True
+CUST1034,LOY2034,59,Male,Married,5k-10k,Sharjah,Regular,2022-04-21,Bronze,2427,False
+CUST1035,LOY2035,45,Female,Single,5k-10k,Ras Al Khaimah,Regular,2020-07-23,Bronze,4000,True
+CUST1036,LOY2036,33,Male,Married,<5k,Abu Dhabi,Regular,2023-07-16,Bronze,5052,True
+CUST1037,LOY2037,32,Other,Married,10k-25k,Ajman,Regular,2023-11-16,Silver,2738,True
+CUST1038,LOY2038,64,Female,Married,10k-25k,Abu Dhabi,High-Value,2019-01-14,Silver,5387,True
+CUST1039,LOY2039,68,Male,Married,<5k,Ajman,Regular,2023-04-04,Bronze,8002,True
+CUST1040,LOY2040,61,Male,Single,10k-25k,Abu Dhabi,Occasional,2023-07-09,Gold,5536,True
+CUST1041,LOY2041,72,Female,Single,5k-10k,Ras Al Khaimah,Occasional,2019-11-23,Silver,13479,True
+CUST1042,LOY2042,69,Female,Single,10k-25k,Ajman,Regular,2022-11-30,Bronze,3913,True
+CUST1043,LOY2043,74,Female,Single,5k-10k,Sharjah,Regular,2021-05-15,Bronze,17450,False
+CUST1044,LOY2044,20,Female,Married,10k-25k,Abu Dhabi,Regular,2020-11-27,Bronze,10636,True
+CUST1045,LOY2045,54,Male,Married,5k-10k,Abu Dhabi,Occasional,2020-07-23,Gold,5726,True
+CUST1046,LOY2046,68,Male,Single,>50k,Ajman,Regular,2019-11-15,Silver,3373,False
+CUST1047,LOY2047,24,Male,Married,<5k,Sharjah,Regular,2020-03-16,Silver,12161,False
+CUST1048,LOY2048,38,Female,Single,5k-10k,Sharjah,Occasional,2024-05-14,Silver,2082,False
+CUST1049,LOY2049,26,Female,Single,<5k,Ras Al Khaimah,Regular,2023-04-13,Silver,16281,True
